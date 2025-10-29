@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "OuterSans";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./assets/fonts/OuterSansBold.woff2");
+}
+
+
+@font-face {
+    font-family: "OuterSans";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("./assets/fonts/OuterSansLight.woff2");
+}
+
+@font-face {
+    font-family: "OuterSans";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./assets/fonts/OuterSansRegular.woff2");
+}
+
+@font-face {
+    font-family: "OuterSans";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("./assets/fonts/OuterSansMedium.woff2");
+}
+
+
+@theme {
+    --font-display: "OuterSans", sans-serif;
+}
